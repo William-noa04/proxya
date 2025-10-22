@@ -1,0 +1,20 @@
+{
+  "name": "Proxya",
+  "short_name": "Proxya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF5E1",
+  "theme_color": "#8DC63F",
+  "icons": [
+    {
+      "src": "icons/proxya-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/proxya-icon-512.png",
+      "sizes": "512x512",
+      "type":  "image/png"
+    }
+  ]
+}
